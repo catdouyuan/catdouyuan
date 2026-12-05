@@ -25,8 +25,6 @@
 
 ## 🐾 A little about me...
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=catdouyuan&data=followers,repositories,stars,commits&theme=dark)](https://github.com/catdouyuan)
-
 Hey there! I'm **catyuan** (`@catdouyuan`), a Computer Science developer focused on **backend & distributed systems, low-level computer systems, high-availability middleware, and AI Agent engineering**.
 
 I enjoy digging down to first principles — whether implementing transport protocols from scratch, tracing tricky environment and concurrency bugs to their root cause, or crafting practical AI-assisted developer workflows.
@@ -65,30 +63,6 @@ Exploring lightweight ReAct-style AI agent runtimes (such as [`helixent`](https:
 | [**csu-httpproxy-**](https://github.com/catdouyuan/csu-httpproxy-) | Concurrent HTTP proxy server featuring I/O multiplexing, connection lifecycle management, and HTTP caching. | `C` `Socket` `Makefile` |
 | [**helixent**](https://github.com/catdouyuan/helixent) | Lightweight library for building ReAct-style AI agent loops on the Bun stack (fork & exploration). | `TypeScript` `Bun` |
 
-## 🛠️ Technologies & Tools
-
-```typescript
-const catyuan = {
-    focus: [
-        "Backend & Distributed Systems",
-        "Computer Systems & Networking",
-        "AI Agent Engineering"
-    ],
-    languages: ["Java", "C", "TypeScript", "JavaScript", "SQL", "Shell"],
-    backendAndMiddleware: [
-        "Java SE / EE", "Microservices", "Distributed Systems",
-        "MySQL", "Redis", "RocketMQ", "Kafka"
-    ],
-    systemsAndNetwork: [
-        "CSAPP", "TCP/IP", "HTTP Proxy", "Linux", "I/O Multiplexing"
-    ],
-    aiAndTooling: [
-        "AI Agent Workflows", "ReAct Loop", "Git", "Docker", "GlazeWM"
-    ],
-    motto: "Talk is cheap. Show me code."
-};
-```
-
 ## 📝 Selected Writing
 
 - 🔧 [Troubleshooting Miniconda GBK UnicodeDecodeError & cygpath in Git Bash](https://catdouyuan.github.io/article.html?slug=gitbash-miniconda-cygpath-gbk-error)
@@ -96,14 +70,6 @@ const catyuan = {
 - 🔍 [Debugging Antigravity OAuth Login Stuck Behind Terminal Proxy](https://catdouyuan.github.io/article.html?slug=antigravity-login-stuck)
 
 > More posts on 👉 [catyuan · Tech Blog](https://catdouyuan.github.io/)
-
-## 📊 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=catdouyuan&theme=tokyonight" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=catdouyuan&theme=tokyonight" width="48%" alt="Most Used Languages"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catdouyuan&theme=tokyonight" width="97%" alt="Contribution Activity"/>
-</div>
 
 ## 📬 Let's connect
 

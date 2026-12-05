@@ -25,8 +25,6 @@
 
 ## 🐾 关于我
 
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=catdouyuan&data=followers,repositories,stars,commits&theme=dark)](https://github.com/catdouyuan)
-
 你好！我是 **catyuan**（`@catdouyuan`），一名专注于**计算机系统底层、后端分布式架构与 AI Agent 工程实践**的软件开发者。
 
 我喜欢把复杂问题拆解到底层原理去理解——无论是亲手实现网络协议栈、定位环境与并发排障的根因，还是把 AI Agent 工作流融入日常研发与效率工具中。
@@ -65,30 +63,6 @@
 | [**csu-httpproxy-**](https://github.com/catdouyuan/csu-httpproxy-) | 并发 HTTP 代理服务器：I/O 多路复用、连接生命周期管理与响应缓存 | `C` `Socket` `Makefile` |
 | [**helixent**](https://github.com/catdouyuan/helixent) | 基于 Bun 技术栈的轻量级 ReAct 风格 AI Agent 循环库（Fork & 实践） | `TypeScript` `Bun` |
 
-## 🛠️ 技术栈与工具
-
-```typescript
-const catyuan = {
-    focus: [
-        "Backend & Distributed Systems",
-        "Computer Systems & Networking",
-        "AI Agent Engineering"
-    ],
-    languages: ["Java", "C", "TypeScript", "JavaScript", "SQL", "Shell"],
-    backendAndMiddleware: [
-        "Java SE / EE", "Microservices", "Distributed Systems",
-        "MySQL", "Redis", "RocketMQ", "Kafka"
-    ],
-    systemsAndNetwork: [
-        "CSAPP", "TCP/IP", "HTTP Proxy", "Linux", "I/O Multiplexing"
-    ],
-    aiAndTooling: [
-        "AI Agent Workflows", "ReAct Loop", "Git", "Docker", "GlazeWM"
-    ],
-    motto: "Talk is cheap. Show me code."
-};
-```
-
 ## 📝 近期博客文章
 
 - 🔧 [Git Bash 启动报 Miniconda UnicodeDecodeError 与 cygpath 错误排查](https://catdouyuan.github.io/article.html?slug=gitbash-miniconda-cygpath-gbk-error)
@@ -96,14 +70,6 @@ const catyuan = {
 - 🔍 [Antigravity 登录踩坑指南：OAuth Token 代理链路定位](https://catdouyuan.github.io/article.html?slug=antigravity-login-stuck)
 
 > 更多文章请访问 👉 [catyuan · 技术博客](https://catdouyuan.github.io/)
-
-## 📊 GitHub 数据概览
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=catdouyuan&theme=tokyonight" width="48%" alt="GitHub Stats"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=catdouyuan&theme=tokyonight" width="48%" alt="Most Used Languages"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=catdouyuan&theme=tokyonight" width="97%" alt="Contribution Activity"/>
-</div>
 
 ## 📬 联系我
 
