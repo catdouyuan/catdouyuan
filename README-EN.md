@@ -3,24 +3,13 @@
 
   <br/><br/>
 
-  <a href="https://catdouyuan.github.io/">
-    <img src="https://img.shields.io/badge/-Blog-7aa2f7?style=for-the-badge&logo=bookstack&logoColor=1a1b26" alt="Tech Blog"/>
-  </a>
-  <a href="mailto:2331958683@qq.com">
-    <img src="https://img.shields.io/badge/-Email-bb9af7?style=for-the-badge&logo=maildotru&logoColor=1a1b26" alt="Email"/>
-  </a>
-  <a href="https://catdouyuan.github.io/feed.xml">
-    <img src="https://img.shields.io/badge/-RSS-e0af68?style=for-the-badge&logo=rss&logoColor=1a1b26" alt="RSS Feed"/>
-  </a>
+  <a href="https://catdouyuan.github.io/"><img src="https://img.shields.io/badge/-Blog-7aa2f7?style=for-the-badge&logo=bookstack&logoColor=1a1b26" alt="Tech Blog"/></a>&nbsp;
+  <a href="mailto:2331958683@qq.com"><img src="https://img.shields.io/badge/-Email-bb9af7?style=for-the-badge&logo=maildotru&logoColor=1a1b26" alt="Email"/></a>
 
   <br/><br/>
 
-  <a href="./README.md">
-    <img src="https://img.shields.io/badge/README-中文-7dcfff?labelColor=1a1b26&style=for-the-badge" alt="Chinese README"/>
-  </a>
-  <a href="./README-EN.md">
-    <img src="https://img.shields.io/badge/README-EN-f7768e?labelColor=1a1b26&style=for-the-badge" alt="English README"/>
-  </a>
+  <a href="./README.md"><img src="https://img.shields.io/badge/README-中文-7dcfff?labelColor=1a1b26&style=for-the-badge" alt="Chinese README"/></a>&nbsp;
+  <a href="./README-EN.md"><img src="https://img.shields.io/badge/README-EN-f7768e?labelColor=1a1b26&style=for-the-badge" alt="English README"/></a>
 </div>
 
 ## 🐾 A little about me...
